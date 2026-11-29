@@ -9,3 +9,10 @@ R6,0805,1,1k,C17513
 "SW1, SW2",SW_SPST_TL3342,2,SW_Push,C318884
 U1,ESP32-S3-WROOM-1,1,ESP32-S3-WROOM-1-N16R8,C2913202
 U2,SOT-23-5,1,AP2112K-3.3,C51118
+
+I also buyed some external components as :
+https://www.amazon.fr/dp/B081NBBRWS?ref=ppx_yo2ov_dt_b_fed_asin_title
+https://www.amazon.fr/dp/B0BZHBMF15?ref=ppx_yo2ov_dt_b_fed_asin_title
+https://www.amazon.fr/dp/B0DQ41SK6C?ref=ppx_yo2ov_dt_b_fed_asin_title
+https://www.amazon.fr/dp/B08BCRZZS3?ref=ppx_yo2ov_dt_b_fed_asin_title
+A DHT22 sensor that I already had. And some buttons
