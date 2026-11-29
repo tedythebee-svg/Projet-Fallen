@@ -1,22 +1,9 @@
-The total of the custom PCB is 104 euros with shipping and taxes
-Designator,Footprint,Quantity,Value,LCSC Part #
--"C1, C2, C5",0805,3,100n,C49678
--"C3, C4",0805,2,10u,C15850
--D1,0805,1,LED,C2297
--J1,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,USB_C_Receptacle_USB2.0_16P,C2765186
--"R1, R2, R5",0805,3,10k,C17414
--"R3, R4",0805,2,5.1k,C27834
--R6,0805,1,1k,C17513
--"SW1, SW2",SW_SPST_TL3342,2,SW_Push,C318884
--U1,ESP32-S3-WROOM-1,1,ESP32-S3-WROOM-1-N16R8,C2913202
--U2,SOT-23-5,1,AP2112K-3.3,C51118
-
-I also buyed some external components as :
-https://www.amazon.fr/dp/B081NBBRWS?ref=ppx_yo2ov_dt_b_fed_asin_title = 19.5 eur
-https://www.amazon.fr/dp/B0BZHBMF15?ref=ppx_yo2ov_dt_b_fed_asin_title = 12 eur
-https://www.amazon.fr/dp/B0DQ41SK6C?ref=ppx_yo2ov_dt_b_fed_asin_title = 12 eur
-https://www.amazon.fr/dp/B08BCRZZS3?ref=ppx_yo2ov_dt_b_fed_asin_title = 8.5 eur
-https://www.amazon.fr/dp/B09B3GRVTM?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1 = 25 eur
-A DHT22 sensor that I already had. And some buttons
-
-Total price : 182.82 dollars (euros)
+Part,What it's for,Qty,Each ($),Total ($),Link,Store
+Custom PCB on JLCPCB,Main ESP32-S3 custom PCB + PCBA assembly,1,63.33,63.33,https://jlcpcb.com,JLCPCB
+Waveshare 2 inch ST7789 IPS LCD Screen (240x320 SPI),2.0 inch color display for Desk Buddy UI,1,19.49,19.49,https://www.amazon.fr/dp/B081NBE...,Amazon
+2.54mm Female & Male Pin Header Connector Kit (130 pcs),Board-to-screen and sensor header connectors,1,12.00,12.00,https://www.amazon.fr/dp/B0BZHBMF15?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1,Amazon
+945 Pcs M3 Screws and Nuts Assortment Kit,M3 screws and nuts for 3D printed enclosure,1,12.00,12.00,https://www.amazon.fr/dp/B09B3GRVTM?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1,Amazon
+Soldering Iron Kit 80W Adjustable Temperature,Soldering headers and DHT22 sensor to PCB,1,25.00,25.00p,https://www.amazon.fr/dp/B09B3GRVTM?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1,Amazon
+Ruthex M3 Threaded Heat-Set Inserts (100 pcs),Threaded brass inserts for 3D printed case,1,8.50,8.50,https://www.amazon.fr/dp/B08BCRZZS3?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1,Amazon
+Shipping of the PCB,JLCPCB shipping fee,1,25.14,25.14,https://jlcpcb.com,JLCPCB
+Tax,JLCPCB VAT / import tax,1,17.36,17.36,https://jlcpcb.com,JLCPCB
