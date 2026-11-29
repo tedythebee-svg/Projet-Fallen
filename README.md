@@ -1,3 +1,8 @@
+s<img width="2048" height="1220" alt="PCB_Screenshot_3D_view_face" src="https://github.com/user-attachments/assets/72d5a45b-624f-46ad-88a7-2267e9fc348a" />
+<img width="2048" height="1220" alt="PCB_Screenshot_3D_view_back" src="https://github.com/user-attachments/assets/576a2fb4-2278-4943-be45-aa4baa7b1c5c" />
+<img width="1518" height="1220" alt="PCB_Screenshot" src="https://github.com/user-attachments/assets/918b4206-384f-43c5-8b6a-d3381c3c9e45" />
+<img width="1403" height="1220" alt="{C570F5A4-AB4E-4E3B-9DC7-AF39109DA53B}" src="https://github.com/user-attachments/assets/0ef1d75a-b912-4304-9a00-a8fdf2022c21" />
+<img width="1578" height="1228" alt="{A9520971-5221-4B7A-B6FA-32CC0D9C769F}" src="https://github.com/user-attachments/assets/7a24da1e-69c2-4b51-b3df-674ed05fa59b" />
 # Desk Buddy (Project Fallen) (My first ever project. I used a bit of AI but not to do my work, just to help me and guide me. As for example the code, I asked the AI the explain, why i wrote this and not that etc, It helped me a lot to understand but I wrote the code.)
 
 An interactive desktop companion (Because why not, it's fun !) ("Pet Rock") powered by a custom PCB featuring an **ESP32-S3-N16R8**, a **2.0" IPS ST7789 LCD waveshare (320x240)**, and a **DHT22** environmental sensor. I already had the DHT22 sensor.
