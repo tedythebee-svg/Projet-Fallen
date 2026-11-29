@@ -1,7 +1,26 @@
- # Projet Fallen
- My project is named, Deskbuddy because I wanted to do a desk companion. I am a begginer.
- So I used AI but not to do my job, my principal objective is to learn electronics and have fun
- My project is using an ESP32-S3-WROOM-1-N16R8, 2 buttons for reset and boot, a led to have a diagnostic etc... (to see every component exactly, look in the BOM)
- To see the schematics and PCB screenshots, look in the Sreenshots.
- ![PCB Front](Screenshots/PCB_Screenshot_3D_view_face.png)
- ![PCB Front](Screenshots/PCB_Screenshot_3D_view_face.png)
+# Desk Buddy (Project Fallen)
+
+An interactive desktop companion ("Pet Rock") powered by a custom PCB featuring an **ESP32-S3-N16R8**, a **2.0" IPS ST7789 LCD (320x240)**, and a **DHT22** environmental sensor.
+
+## Features
+- **43-Frame Pixel-Art Mascot (64x64px scaled 2x):** Dynamically reacts to ambient temperature and humidity with custom frame timings exported from LibreSprite.
+- **Room Comfort Bar & Climate Logger:** Real-time comfort score (0–100%) plus Min/Max temperature and humidity tracking since boot.
+- **3-Button Navigation (`LEFT`, `OK`, `RIGHT`):**
+  - **Buddy View:** Pet the rock using `OK` to trigger a happy reaction.
+  - **Climate View:** View session Min/Max temperature, humidity, and comfort index.
+  - **System View:** Monitor uptime, free PSRAM, and cycle PWM backlight brightness with `OK`.
+
+## Hardware Pinout (ESP32-S3)
+| Peripheral | GPIO | Connector |
+| :--- | :--- | :--- |
+| Button `LEFT` | GPIO 4 | J4 Pin 2 |
+| Button `OK` | GPIO 6 | J4 Pin 3 |
+| Button `RIGHT` | GPIO 7 | J4 Pin 4 |
+| DHT22 Data | GPIO 8 | J5 Pin 2 (10k pull-up on PCB) |
+| TFT `DC` / `CS` / `MOSI` / `SCLK` | GPIO 9 / 10 / 11 / 12 | J2 |
+| TFT `BLK` (PWM) / `RST` | GPIO 13 / 14 | J2 |
+
+## Build & Flash (Arduino IDE)
+1. Select **ESP32S3 Dev Module** with **USB CDC On Boot: Enabled**.
+2. Install `Adafruit GFX Library`, `Adafruit ST7735 and ST7789 Library`, and `DHT sensor library`.
+3. Open `Code_Fallen.ino` (with `sprites.h` in the same folder) and upload.
